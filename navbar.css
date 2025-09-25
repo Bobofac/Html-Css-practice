@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #000000;
+    font-weight: normal;
+    text-decoration: none;
+    font-style: normal;
+    font-variant: normal;
+    text-transform: none;
+    background-color: #2e2929;
+    padding-top: 60px; /*Ajuster*/
+    /* background-image: url("");
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+
+li, a, button{
+    list-style: none;
+    text-decoration: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    /* Fixer le Navbar */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.logo{
+    width:100px;
+}
+.liens li{
+    display: inline-block;
+    padding: 10px;
+}
+.liens a{
+    padding: 10px;
+    color: black;
+}
+.liens a:hover{
+    transition: color 0.3s ease;
+    color: aquamarine;
+}
+button{
+    background-color: aqua;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+button:hover{
+    background-color: rgb(17, 17, 57);
+}
+button a{
+    text-decoration: none;
+    color: black;
+}
+button a:hover{
+    color: white;
+}

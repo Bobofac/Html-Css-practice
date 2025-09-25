@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: radial-gradient(circle, rgba(100,0,10,1) 13%, rgba(0,0,0,1) 100%);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    position: relative;
+    text-align: center;
+}
+
+.background-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 10rem;
+    color: rgba(0, 0, 0, 0.2); /* Texte semi-transparent */
+    font-weight: bold;
+    letter-spacing: 2rem;
+}
+
+.center-image {
+    position: relative;
+    width: 1060px; /* Ajuste la taille de l’image */
+    /* height: 700px; */
+    z-index: 1; /* Place l'image au-dessus du texte */
+    object-fit: cover;
+    border: none;
+    filter: brightness(0.5);
+}

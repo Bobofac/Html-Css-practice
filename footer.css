@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+footer{
+    background-color: rgb(28, 27, 27);
+}
+.footer-container{
+    width: 100%;
+    padding: 70px 30px 20px;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+
+}
+.icons a{
+    margin: 10px;
+    border-radius: 50%;
+    opacity: 0.5;
+    text-decoration: none;
+}
+.icons a:hover{
+    opacity: 1;
+}
+.icons a i{
+    transition: all 0.3s ease;
+    font-size: 25px;
+    color: black;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+}
+.icons a i:hover{
+    background-color: rgb(17, 17, 57);
+    color: white;
+}
+
+.footernav{
+    margin: 30px 0;
+}
+.footernav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.footernav ul li a{
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    opacity: 0.7;
+}
+
+.footernav ul li a:hover{
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+.footerbottom{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
